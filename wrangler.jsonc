@@ -22,6 +22,7 @@
   "vars": {
     // Password hashing strength (PBKDF2-SHA256). Runs inside the Durable Object, which has a generous CPU budget.
     "PASSWORD_ITERATIONS": "100000"
+    "TWILIO_SID": "AC7eec44de33457127ef46b835cce9cc51"
   },
 
   // Optional notifications — add as secrets in the Cloudflare dashboard (Workers → openrepairpos → Settings → Variables):
